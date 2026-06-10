@@ -1,0 +1,276 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #000000;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #060114;
+    color: white;
+    padding: 14px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 26px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.nav a {
+    margin-left: 22px;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+
+.nav a:hover {
+    color: #e9b465;
+}
+
+/* HERO */
+.hero {
+    min-height: 90vh;
+    background: url("https://img.freepik.com/free-vector/golden-details-dark-paper-layers-background_23-2148387727.jpg?semt=ais_hybrid&w=740&q=80") center / cover no-repeat;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+    position: relative;
+}
+
+
+.profile-img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #000000;
+    margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+    .profile-img {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: #dfab1b;
+}
+
+.btn-wa {
+    margin-top: 25px;
+    padding: 14px 32px;
+    background: #349c5a;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-wa:hover {
+    background: #16a34a;
+}
+
+/* SECTION */
+.section {
+    padding: 80px 22px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section h2 {
+    font-size: 26px;
+    margin-bottom: 25px;
+    text-align: center;
+    color: #0f172a;
+}
+
+/* ABOUT */
+.about p {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    color: #475569;
+}
+
+/* EXPERIENCE */
+.experience-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.experience-card {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.experience-card:hover {
+    transform: translateY(-6px);
+}
+
+.experience-card h3 {
+    margin-bottom: 6px;
+    color: #0f172a;
+}
+
+.experience-card span {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.experience-card p {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #475569;
+}
+
+
+/* SKILLS */
+.skill-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 24px;
+}
+
+.skill-card {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+}
+
+.skill-card h3 {
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+.skill-card p {
+    font-size: 14px;
+    color: #475569;
+}
+
+/* PORTFOLIO */
+.portfolio-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.portfolio-card {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-6px);
+}
+
+.portfolio-card h3 {
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+.portfolio-card p {
+    font-size: 14px;
+    color: #475569;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin-top: 8px;
+    color: #475569;
+}
+
+/* FOOTER */
+.footer {
+    background: #020617;
+    color: #94a3b8;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 768px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: #020617;
+        flex-direction: column;
+    }
+
+    .nav a {
+        padding: 15px;
+        border-top: 1px solid #1e293b;
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .profile-img {
+        width: 120px;
+        height: 120px;
+    }
+}
